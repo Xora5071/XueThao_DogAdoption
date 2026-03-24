@@ -1,0 +1,14 @@
+﻿<Window x:Class="XueThao_DogAdoption.DogAdoption_Checkout"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:XueThao_DogAdoption"
+        mc:Ignorable="d"
+        Title="Dog Adoption Checkout" Height="450" Width="800">
+    <Grid>
+        <Button x:Name="btnAdopt" Content="Adopt" HorizontalAlignment="Left" Height="20" Margin="536,254,0,0" VerticalAlignment="Top" Width="68"/>
+        <Image HorizontalAlignment="Center" Height="200" Margin="0,25,0,0" VerticalAlignment="Top" Width="298"/>
+
+    </Grid>
+</Window>

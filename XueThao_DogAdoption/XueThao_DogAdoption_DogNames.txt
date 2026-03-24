@@ -1,0 +1,7 @@
+//
+//name    Breed            weight  DOB     Pic    Gender  HaveShots  Colors
+
+Bone, Red Bone Coonhound,  70
+Lisa, Golden Retriever,    50 
+Bart, Golden Retriever,    60
+No. 0, Canine              80
